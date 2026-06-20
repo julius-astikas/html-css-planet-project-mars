@@ -1,0 +1,198 @@
+/* Smooth scroll for navigation links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main page style */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0b0f19;
+  color: #f8fafc;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 24px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(11, 15, 25, 0.8);
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e86a33;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  display: block;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+}
+
+.nav a {
+  position: relative;
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: bold;
+  padding-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #e86a33;
+  transition: width 0.3s ease;
+}
+
+/* Hover effect */
+.nav a:hover {
+  color: #e86a33;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* Active section after clicking nav link */
+body:has(#about:target) .nav a[href="#about"],
+body:has(#facts:target) .nav a[href="#facts"],
+body:has(#gallery:target) .nav a[href="#gallery"] {
+  color: #e86a33;
+}
+
+body:has(#about:target) .nav a[href="#about"]::after,
+body:has(#facts:target) .nav a[href="#facts"]::after,
+body:has(#gallery:target) .nav a[href="#gallery"]::after {
+  width: 100%;
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  padding: 160px 8% 80px;
+  display: flex;
+  align-items: center;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)),
+    url("images/mars-hero.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 520px;
+}
+
+.hero h1 {
+  font-size: 100px;
+  line-height: 1;
+}
+
+.hero h2 {
+  color: #e86a33;
+  font-size: 32px;
+  margin: 16px 0;
+}
+
+.hero p {
+  max-width: 420px;
+  margin-bottom: 32px;
+}
+
+.button {
+  display: inline-block;
+  padding: 16px 28px;
+  background-color: #e86a33;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+/* Shared section style */
+.section {
+  padding: 80px 8%;
+}
+
+.small-title {
+  color: #e86a33;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* About */
+.about {
+  display: flex;
+  gap: 64px;
+  align-items: center;
+}
+
+.about img {
+  width: 50%;
+  border-radius: 12px;
+}
+
+.text-content {
+  max-width: 520px;
+}
+
+.text-content h2,
+.facts h2,
+.gallery h2 {
+  font-size: 36px;
+  margin-bottom: 24px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .nav {
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 64px;
+  }
+
+  .about {
+    flex-direction: column;
+  }
+
+  .about img {
+    width: 100%;
+  }
+}
