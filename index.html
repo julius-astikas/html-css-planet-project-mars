@@ -3,7 +3,100 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Mars Planet Project</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body></body>
+
+  <body>
+    <!-- Header with navigation -->
+    <header class="header">
+      <a href="#hero" class="logo">🔴 MARS</a>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#facts">Facts</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+    </header>
+
+    <!-- Hero section -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1>MARS</h1>
+        <h2>The Red Planet</h2>
+        <p>
+          Mars is the fourth planet from the Sun and our dusty, cold neighbor in
+          space.
+        </p>
+        <a href="#about" class="button">Explore Mars →</a>
+      </div>
+    </section>
+
+    <main>
+      <!-- About section -->
+      <section id="about" class="section about">
+        <img src="images/mars-landscape.png" alt="Mars landscape" />
+
+        <div class="text-content">
+          <p class="small-title">About Mars</p>
+          <h2>A Planet Like No Other</h2>
+          <p>
+            Mars is a world of extremes. It has the tallest volcano in the solar
+            system, giant canyons, polar ice caps and a dusty red surface.
+          </p>
+          <p>
+            Scientists believe Mars may have had liquid water in the past,
+            making it one of the most explored planets in our solar system.
+          </p>
+        </div>
+      </section>
+
+      <!-- Facts section -->
+      <section id="facts" class="section facts">
+        <p class="small-title">Quick Facts</p>
+        <h2>Key Facts About Mars</h2>
+
+        <div class="fact-cards">
+          <article class="fact-card">
+            <h3>228M km</h3>
+            <p>Distance from Sun</p>
+          </article>
+
+          <article class="fact-card">
+            <h3>24.6 h</h3>
+            <p>Length of Day</p>
+          </article>
+
+          <article class="fact-card">
+            <h3>2</h3>
+            <p>Moons</p>
+          </article>
+
+          <article class="fact-card">
+            <h3>-63°C</h3>
+            <p>Average Temperature</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Gallery section -->
+      <section id="gallery" class="section gallery">
+        <p class="small-title">Gallery</p>
+        <h2>Explore Mars</h2>
+
+        <div class="gallery-grid">
+          <img src="images/mars-rover.png" alt="Mars rover" />
+          <img src="images/mars-canyon.png" alt="Mars canyon" />
+          <img src="images/mars-surface.png" alt="Mars surface" />
+          <img src="images/mars-craters.png" alt="Mars craters" />
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; Julius & Slava</p>
+      <p>Kodehode 2026</p>
+    </footer>
+  </body>
 </html>
