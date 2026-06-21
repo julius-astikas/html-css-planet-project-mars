@@ -221,3 +221,25 @@ body {
     max-width: 360px;
   }
 }
+
+/* Parallax styling */
+/* Enable `background-attachment: fixed` on non-touch desktop by adding
+   the `parallax-enabled` class to the body (handled in script.js). */
+.parallax-enabled .hero {
+  background-attachment: fixed;
+  background-position: center center;
+}
+
+/* Ensure mobile keeps performant scrolling (script will adjust background)
+   Media query keeps attachment as scroll on small screens */
+@media (max-width: 768px) {
+  .parallax-enabled .hero {
+    background-attachment: scroll;
+  }
+}
+
+/* Optional: smooth and subtle parallax content transform */
+.hero-content {
+  transform: translateZ(0);
+  transition: transform 0.2s ease-out;
+}
