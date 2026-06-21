@@ -30,10 +30,11 @@ html-css-planet-project-mars/
 │   ├── mars-craters.png
 │   ├── mars-hero.png
 │   ├── mars-landscape.png
+│   ├── mars-logo-icon-transparent.png
 │   ├── mars-rover.png
 │   └── mars-surface.png
 ├── index.html
-├── Style.css
+├── style.css
 ├── script.js
 └── README.md
 ```

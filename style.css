@@ -73,22 +73,14 @@ body {
   transition: width 0.3s ease;
 }
 
-/* Hover effect */
-.nav a:hover {
-  color: #e86a33;
-}
-
-.nav a:hover::after {
-  width: 100%;
-}
-
-/* Active section after clicking nav link */
+.nav a:hover,
 body:has(#about:target) .nav a[href="#about"],
 body:has(#facts:target) .nav a[href="#facts"],
 body:has(#gallery:target) .nav a[href="#gallery"] {
   color: #e86a33;
 }
 
+.nav a:hover::after,
 body:has(#about:target) .nav a[href="#about"]::after,
 body:has(#facts:target) .nav a[href="#facts"]::after,
 body:has(#gallery:target) .nav a[href="#gallery"]::after {
@@ -110,6 +102,8 @@ body:has(#gallery:target) .nav a[href="#gallery"]::after {
 
 .hero-content {
   max-width: 520px;
+  transform: translateZ(0);
+  transition: transform 0.2s ease-out;
 }
 
 .hero h1 {
@@ -173,6 +167,67 @@ body:has(#gallery:target) .nav a[href="#gallery"]::after {
   margin-bottom: 24px;
 }
 
+/* Facts */
+.facts {
+  text-align: center;
+  background-color: #080b12;
+}
+
+.fact-cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.fact-card {
+  width: 220px;
+  padding: 32px 24px;
+  background-color: #111827;
+  border: 1px solid #2d3748;
+  border-radius: 12px;
+}
+
+.fact-card h3 {
+  font-size: 32px;
+}
+
+.fact-card p {
+  color: #e86a33;
+}
+
+/* Gallery */
+.gallery {
+  text-align: center;
+}
+
+.gallery-grid {
+  display: flex;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.gallery-grid img {
+  width: 25%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+  padding: 40px;
+  text-align: center;
+  background-color: #080b12;
+  color: #94a3b8;
+}
+
+/* Parallax styling */
+.parallax-enabled .hero {
+  background-attachment: fixed;
+  background-position: center center;
+}
+
 /* Responsive design */
 @media (max-width: 768px) {
   .header {
@@ -194,5 +249,21 @@ body:has(#gallery:target) .nav a[href="#gallery"]::after {
 
   .about img {
     width: 100%;
+  }
+
+  .fact-cards,
+  .gallery-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .fact-card,
+  .gallery-grid img {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .parallax-enabled .hero {
+    background-attachment: scroll;
   }
 }
